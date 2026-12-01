@@ -1,0 +1,26 @@
+Role: Full Stack AI Engineer
+Department: Product & AI Engineering
+Location: Hybrid / Remote
+Experience: 3-5+ years
+
+About the Role:
+We are looking for a Full Stack AI Engineer to design and build end-to-end AI-powered web applications. You will orchestrate LLM workflows, build high-performance FastAPI backends, and craft responsive user interfaces in React.
+
+Key Responsibilities:
+- Design and build generative AI pipelines and agentic workflows using LangChain and LangGraph.
+- Build robust, asynchronous REST APIs using Python and FastAPI.
+- Implement vector search, embeddings, and RAG architectures using FAISS or PostgreSQL (pgvector).
+- Develop modern, responsive frontends using React, TypeScript, and Tailwind CSS.
+- Containerize and deploy services using Docker.
+
+Required Qualifications & Skills:
+- 3+ years of professional software development experience.
+- Strong proficiency in Python, FastAPI, and asynchronous backend development.
+- Hands-on experience with LangChain, LangGraph, RAG, and Vector Databases (FAISS, pgvector).
+- Proficient in React, TypeScript, and modern frontend development.
+- Familiarity with SQL databases (PostgreSQL / SQLite) and Docker.
+- Bachelor's degree in Computer Science, Engineering, or equivalent experience.
+
+Nice to Have:
+- Experience with Next.js, Redis, and PyTorch.
+- Knowledge of prompt engineering, LLM evaluation, and bias auditing.

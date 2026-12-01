@@ -1,0 +1,22 @@
+POOJA VERMA
+pooja.verma@example.com | Delhi, India
+
+OBJECTIVE
+Motivated Computer Science graduate seeking an Entry-Level Software Engineering role to apply Python and web development skills.
+
+TECHNICAL SKILLS
+Python, JavaScript, HTML, CSS, Flask, SQLite, Git, Object-Oriented Programming (OOP)
+
+EXPERIENCE & INTERNSHIPS
+Software Engineering Intern | AlphaTech Solutions (6 months, 2024)
+- Assisted backend team in building CRUD APIs using Python and Flask.
+- Designed database schemas in SQLite and wrote unit tests.
+- Built a basic student portal UI using HTML, CSS, and vanilla JavaScript.
+
+ACADEMIC PROJECTS
+- AI Chatbot: Built a rule-based and API-driven chatbot in Python.
+- Portfolio Website: Responsive web page hosted on GitHub Pages.
+
+EDUCATION
+B.Tech in Computer Science, 2024
+CGPA: 8.4/10
